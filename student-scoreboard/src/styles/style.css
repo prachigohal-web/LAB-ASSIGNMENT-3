@@ -1,0 +1,123 @@
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  color: #00f7ff;
+
+  
+  background-color: #020b12;
+  background-image: 
+    linear-gradient(#00f7ff11 1px, transparent 1px),
+    linear-gradient(90deg, #00f7ff11 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+.app {
+  width: 80%;
+  margin: auto;
+  padding: 20px;
+}
+
+.title {
+  font-size: 48px;
+  color: #00f7ff;
+  margin-bottom: 30px;
+
+  
+  text-shadow: 
+    0 0 5px #00f7ff,
+    0 0 10px #00f7ff,
+    0 0 20px #00f7ff,
+    0 0 40px #00f7ff;
+}
+
+
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  background: transparent;
+  border: 1px solid #00f7ff;
+  padding: 10px;
+  color: #00f7ff;
+  outline: none;
+}
+
+input::placeholder {
+  color: #00f7ff88;
+}
+
+
+button {
+  border: 1px solid #00f7ff;
+  background: transparent;
+  color: #00f7ff;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #00f7ff;
+  color: black;
+  box-shadow: 0 0 10px #00f7ff;
+}
+
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: 0 0 15px rgba(0, 247, 255, 0.2);
+}
+
+th {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #00f7ff;
+}
+
+td {
+  padding: 12px;
+  border-bottom: 1px solid #00f7ff33;
+}
+
+
+.score {
+  color: #ffc857;
+  font-weight: bold;
+}
+
+
+.pass {
+  color: #00ff88;
+  border: 1px solid #00ff88;
+  padding: 4px 10px;
+  display: inline-block;
+  box-shadow: 0 0 8px #00ff88;
+}
+
+.fail {
+  color: #ff4d4d;
+  border: 1px solid #ff4d4d;
+  padding: 4px 10px;
+  display: inline-block;
+  box-shadow: 0 0 8px #ff4d4d;
+}
+
+
+td input {
+  width: 60px;
+  background: transparent;
+  border: 1px solid #00f7ff;
+  color: #00f7ff;
+  padding: 5px;
+}
